@@ -1,0 +1,53 @@
+name: Update
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    name: Update upstream sources
+    runs-on: nixos
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Refresh source.json and flake.lock
+        run: |
+          nix run .#update -- source.json
+          nix flake update
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build
+        if: steps.diff.outputs.changed == 'true'
+        run: nix build --quiet --no-link .#chatgpt .#update
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          version=$(nix eval --raw .#chatgpt.version)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json flake.lock
+          if git diff --cached --quiet source.json; then
+            msg="chore: bump nixpkgs"
+          else
+            msg="chore: chatgpt ${version}"
+          fi
+          git commit -m "$msg"
+          git push origin HEAD:main

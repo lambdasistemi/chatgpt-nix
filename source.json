@@ -1,0 +1,30 @@
+{
+  "x86_64-linux": {
+    "version": "26.1123.101703",
+    "src": {
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb",
+      "hash": "sha256-lun+GgfX2Bj7p/0BZFpf+OxKm8cXy3ICjN9YbZj/pzE="
+    },
+    "primaryRuntime": {
+      "version": "26.1201.11735",
+      "src": {
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1201.11735/codex-primary-runtime-linux-x64-26.1201.11735.tar.xz",
+        "hash": "sha256-lYW/7VAX4Ac9le0sW1zn84hgohdSfNRjgbgE4xQadvs="
+      }
+    }
+  },
+  "aarch64-linux": {
+    "version": "26.1123.101703",
+    "src": {
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb",
+      "hash": "sha256-lurbHDs+siZYSccd0bleqkghA7OUD/ihJQ+o6siYY5E="
+    },
+    "primaryRuntime": {
+      "version": "26.1201.11735",
+      "src": {
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1201.11735/codex-primary-runtime-linux-arm64-26.1201.11735.tar.xz",
+        "hash": "sha256-aitgWgyh1Yo4Nnl/b26xDCPzwZduXsAUauOrF677fXQ="
+      }
+    }
+  }
+}
