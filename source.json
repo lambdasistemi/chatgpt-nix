@@ -1,29 +1,29 @@
 {
   "x86_64-linux": {
-    "version": "26.1123.101703",
+    "version": "26.1201.41126",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb",
-      "hash": "sha256-lun+GgfX2Bj7p/0BZFpf+OxKm8cXy3ICjN9YbZj/pzE="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_amd64.deb",
+      "hash": "sha256-02rnMWlplgWDMsKwOWHBnnUuXDMBXUJbgGjCX4dpWqY="
     },
     "primaryRuntime": {
-      "version": "26.1204.10027",
+      "version": "26.1204.11421",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1204.10027/codex-primary-runtime-linux-x64-26.1204.10027.tar.xz",
-        "hash": "sha256-DtoM4gW4Uf8bBm92G+kqKOkqaQOYCCmxCOYf2ucgW0U="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1204.11421/codex-primary-runtime-linux-x64-26.1204.11421.tar.xz",
+        "hash": "sha256-maVNFv4THZOaqyQbuidN44Pu+/jIhmnZbLstNT5RiAU="
       }
     }
   },
   "aarch64-linux": {
-    "version": "26.1123.101703",
+    "version": "26.1201.41126",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb",
-      "hash": "sha256-lurbHDs+siZYSccd0bleqkghA7OUD/ihJQ+o6siYY5E="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_arm64.deb",
+      "hash": "sha256-17tYELT3nFC5y2rx54QatrIC6oWT+A8C4QPWioZgTFs="
     },
     "primaryRuntime": {
-      "version": "26.1204.10027",
+      "version": "26.1204.11421",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1204.10027/codex-primary-runtime-linux-arm64-26.1204.10027.tar.xz",
-        "hash": "sha256-jTwS/uVlNpSxc1OQ1n+qp/yLX3x8158kO/VmBZKskjo="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1204.11421/codex-primary-runtime-linux-arm64-26.1204.11421.tar.xz",
+        "hash": "sha256-uwYpg5oo6bb2L79i8+DebIxcxrKW0wDhlaRcP4SekEI="
       }
     }
   }
