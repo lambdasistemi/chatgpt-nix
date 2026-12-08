@@ -20,10 +20,10 @@
       "hash": "sha256-17tYELT3nFC5y2rx54QatrIC6oWT+A8C4QPWioZgTFs="
     },
     "primaryRuntime": {
-      "version": "26.1205.12249",
+      "version": "26.1207.11428",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1205.12249/codex-primary-runtime-linux-arm64-26.1205.12249.tar.xz",
-        "hash": "sha256-/D7kg2Pnd3k+GskRqbF1LvzM1aAYqt5XhQtw419n6EQ="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1207.11428/codex-primary-runtime-linux-arm64-26.1207.11428.tar.xz",
+        "hash": "sha256-cJDyL/BDb6uANyVH5snibG33dlYx62VOMTq41yN3IxM="
       }
     }
   }
