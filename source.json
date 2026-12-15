@@ -1,29 +1,29 @@
 {
   "x86_64-linux": {
-    "version": "26.1201.41126",
+    "version": "26.1212.32238",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_amd64.deb",
-      "hash": "sha256-02rnMWlplgWDMsKwOWHBnnUuXDMBXUJbgGjCX4dpWqY="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.32238_amd64.deb",
+      "hash": "sha256-iQ31Tcs4WJBr051w4V3yrzG3XsDw2RPO3DUMtPT40+s="
     },
     "primaryRuntime": {
-      "version": "26.1207.11428",
+      "version": "26.1215.10148",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1207.11428/codex-primary-runtime-linux-x64-26.1207.11428.tar.xz",
-        "hash": "sha256-b8h3woYzRZkgi6fvXzIKujPCQxxUlKOrIsUXvJUIxX8="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1215.10148/codex-primary-runtime-linux-x64-26.1215.10148.tar.xz",
+        "hash": "sha256-tuT5elL5RCaDmNUuLUpHn1ABu99gzI/UIytlph2qW40="
       }
     }
   },
   "aarch64-linux": {
-    "version": "26.1201.41126",
+    "version": "26.1212.32238",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_arm64.deb",
-      "hash": "sha256-17tYELT3nFC5y2rx54QatrIC6oWT+A8C4QPWioZgTFs="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.32238_arm64.deb",
+      "hash": "sha256-nC7SVHzr/ECLXk4ez1fmM0EXERomrY22JWQUiwyMhvI="
     },
     "primaryRuntime": {
-      "version": "26.1207.11428",
+      "version": "26.1215.10148",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1207.11428/codex-primary-runtime-linux-arm64-26.1207.11428.tar.xz",
-        "hash": "sha256-cJDyL/BDb6uANyVH5snibG33dlYx62VOMTq41yN3IxM="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1215.10148/codex-primary-runtime-linux-arm64-26.1215.10148.tar.xz",
+        "hash": "sha256-0HAu1j5j6XaFtBiCOdWCb0bmZC07cO4U8M9Jd0SbWrU="
       }
     }
   }
