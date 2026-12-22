@@ -6,10 +6,10 @@
       "hash": "sha256-Dt/4UNqI9ByNST8t111NsMh/lny3oqLFLxtXX/Hs+vw="
     },
     "primaryRuntime": {
-      "version": "26.1218.11356",
+      "version": "26.1221.11919",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1218.11356/codex-primary-runtime-linux-x64-26.1218.11356.tar.xz",
-        "hash": "sha256-5Utg5FAYXKoP1S/QwXGmOD3fQfqfjy/FM33O2DNtnVE="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1221.11919/codex-primary-runtime-linux-x64-26.1221.11919.tar.xz",
+        "hash": "sha256-P8p214mAn7wbeQcVRMbvj8LLUZkVUV20roSj4BuyUak="
       }
     }
   },
@@ -20,10 +20,10 @@
       "hash": "sha256-PBiNFnHU9GJMJW0xBSbsoaWV/PU2IIL0VaQHl5Tp0T4="
     },
     "primaryRuntime": {
-      "version": "26.1218.11356",
+      "version": "26.1221.11919",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1218.11356/codex-primary-runtime-linux-arm64-26.1218.11356.tar.xz",
-        "hash": "sha256-AmYlzZM/in48UQwaJoXHrOmdkkFUFMizbXvjyNT1TCM="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1221.11919/codex-primary-runtime-linux-arm64-26.1221.11919.tar.xz",
+        "hash": "sha256-DtIzTxAw7Cabcy4aEAL3Tzxd5CQbsMaMK/fTe6CWUvk="
       }
     }
   }
